@@ -1,3 +1,7 @@
+## [v0.5.18](https://github.com/ytkg/komeda/compare/v0.5.17...v0.5.18) - 2026-12-19
+
+- Update menu data by @github-actions[bot] in https://github.com/ytkg/komeda/pull/204
+
 ## [v0.5.17](https://github.com/ytkg/komeda/compare/v0.5.16...v0.5.17) - 2026-12-10
 
 - Update menu data by @github-actions[bot] in https://github.com/ytkg/komeda/pull/202
